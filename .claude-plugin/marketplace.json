@@ -1,0 +1,14 @@
+{
+    "name": "bitdefender-securepass",
+    "description": "Bitdefender SecurePass plugins for Claude.",
+    "owner": {
+        "name": "Bitdefender SecurePass"
+    },
+    "plugins": [
+        {
+            "name": "securepass-for-ai-agents",
+            "source": "./",
+            "description": "Lets Claude use the API keys and OAuth credentials saved in Bitdefender SecurePass without ever seeing them."
+        }
+    ]
+}

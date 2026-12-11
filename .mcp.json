@@ -1,0 +1,10 @@
+{
+    "mcpServers": {
+        "connector": {
+            "command": "${CLAUDE_PLUGIN_ROOT}/scripts/securepass-for-ai-agents",
+            "args": [
+                "mcp"
+            ]
+        }
+    }
+}

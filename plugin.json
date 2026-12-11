@@ -1,0 +1,9 @@
+{
+    "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+    "name": "securepass-for-ai-agents",
+    "version": "0.1.0",
+    "description": "Lets your AI agent use the API keys and OAuth credentials saved in Bitdefender SecurePass without ever seeing them.",
+    "author": {
+        "name": "Bitdefender SecurePass"
+    }
+}

@@ -1,0 +1,4 @@
+# The launchers run as they are checked out: the Windows one needs CRLF line endings and the macOS one LF, whatever
+# the machine that commits or clones them.
+scripts/*.cmd text eol=crlf
+scripts/securepass-for-ai-agents text eol=lf

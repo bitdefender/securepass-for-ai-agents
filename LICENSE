@@ -1,0 +1,11 @@
+Copyright (c) 2026 Bitdefender
+
+Use of this software is governed by Bitdefender’s End User License Agreement:
+
+https://www.bitdefender.com/en-us/site/view/subscription-agreement-and-terms-of-services-for-home-user-solutions
+
+Bitdefender SecurePass for AI Agents is a solution that allows You to let an artificial intelligence agent make requests to third-party services using the API keys and OAuth credentials You store in Bitdefender SecurePass, without disclosing those credentials to the agent. The solution requires a Bitdefender SecurePass account, the Bitdefender SecurePass browser extension and the Bitdefender SecurePass for AI Agents application.
+
+By allowing an agent to use Your credentials, You represent that You have all necessary rights and permissions to do so and that You comply with laws, regulations and any relevant terms of service (terms of use, other website or application based document) or third party rights in relation to the services the agent accesses on Your behalf. You remain responsible for the access You grant to agents and for the requests they make with Your credentials. Bitdefender does not warrant that the solution will prevent every unintended or unauthorized request made by an agent.
+
+Bitdefender is not affiliated with or responsible for any third-party agents, platforms or services used with this solution and use of such third-party services remains subject to their respective terms and conditions. You acknowledge that to the maximum extent permitted by law, Bitdefender shall not be liable for any direct, indirect, incidental, consequential, or special damages arising out of or in connection with the use of, or reliance upon, Bitdefender SecurePass for AI Agents.

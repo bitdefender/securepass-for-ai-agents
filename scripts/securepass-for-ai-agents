@@ -1,0 +1,9 @@
+#!/bin/sh
+# Starts the agent of the Bitdefender SecurePass for AI Agents app. The app is installed on its own, outside this
+# plugin; on Windows the .cmd file next to this one does the same.
+app="/Applications/Bitdefender SecurePass for AI Agents.app/Contents/MacOS/securepass-for-ai-agents"
+if [ ! -x "$app" ]; then
+    echo "Bitdefender SecurePass for AI Agents is not installed: $app was not found." >&2
+    exit 1
+fi
+exec "$app" "$@"

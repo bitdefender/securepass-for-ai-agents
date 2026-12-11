@@ -1,0 +1,9 @@
+{
+    "name": "securepass-for-ai-agents",
+    "displayName": "Bitdefender SecurePass for AI Agents",
+    "version": "0.1.0",
+    "description": "Lets Claude use the API keys and OAuth credentials saved in Bitdefender SecurePass without ever seeing them.",
+    "author": {
+        "name": "Bitdefender SecurePass"
+    }
+}
